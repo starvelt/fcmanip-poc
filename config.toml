@@ -1,0 +1,15 @@
+[device]
+id = 6
+width = 320
+height = 240
+
+[template]
+path = "./template.png"
+threshold = 0.9
+
+[timer]
+countdown_seconds = 2.6
+
+[beep]
+frequency = 2000
+duration = 100
